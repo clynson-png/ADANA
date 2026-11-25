@@ -1,8 +1,8 @@
 {
   "schema": "HCI_ATHLETE_PORTAL_PUBLICATION_MANIFEST_V1",
-  "generatedAt": "2026-11-10T21:47:17.885Z",
+  "generatedAt": "2026-11-25T17:08:23.563Z",
   "sourceAuthority": "HCI20_LOCAL_CANONICAL_SQLITE",
-  "athleteCount": 7,
+  "athleteCount": 8,
   "portals": [
     {
       "athleteName": "LEAD LOCAL TEST",
@@ -390,6 +390,68 @@
       "publicationUrl": "https://clynson-png.github.io/ADANA/chateubrian/athlete.html",
       "portal": "chateubrian/athlete.html",
       "publishedAt": "2026-11-10T21:47:17.885Z"
+    },
+    {
+      "athleteName": "AZEVEDO, LUIZ",
+      "slug": "azevedo-luiz",
+      "modality": "RIFLE",
+      "sessions": 2,
+      "predictedNext": 592.41,
+      "predictionMethod": "LOGARITHMIC_TREND",
+      "trainingExportScope": {
+        "contract": "HCI_ATHLETE_PORTAL_EXPORT_SCOPE_V1",
+        "status": "READY_FOR_COACH_REVIEW",
+        "labelPt": "1 semana de treino",
+        "labelEn": "1 training week",
+        "dateBasis": "SESSION_SCHEDULE",
+        "calendarScopeReliable": true,
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "daySpan": 7,
+        "weekSpan": 1,
+        "monthSpan": 1,
+        "sessionCount": 8,
+        "technicalCount": 4,
+        "physicalCount": 2,
+        "mentalCount": 2,
+        "domains": [
+          {
+            "domain": "MENTAL",
+            "count": 2
+          },
+          {
+            "domain": "NEUROMUSCULAR",
+            "count": 2
+          },
+          {
+            "domain": "TECHNICAL",
+            "count": 4
+          }
+        ],
+        "blockedReason": null,
+        "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V1",
+        "publishedPlanVersionId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE_V10"
+      },
+      "portalPersistedAt": "2026-11-25T16:33:45.001Z",
+      "adanaStaticKnowledge": {
+        "status": "PUBLISHED_WITH_AUTHORIZED_ATHLETE_PORTAL",
+        "schema": "ADANA_STATIC_PORTAL_N2_1_KNOWLEDGE_V1",
+        "modality": "RIFLE",
+        "questionGuideCount": 126,
+        "selectedSourceChunkCount": 86
+      },
+      "staleAfterDays": 10,
+      "sourcePlanId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE",
+      "sourcePlanVersionId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE_V10",
+      "sourcePlanVersion": 11,
+      "publicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
+      "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V1",
+      "currentVersionNumber": 1,
+      "currentPlanApprovalStatus": "DRAFT",
+      "replacementStatus": "APPROVED_SOURCE_RETAINED",
+      "blockedByCurrentPlanVersionId": null,
+      "portal": "azevedo-luiz/athlete.html",
+      "publishedAt": "2026-11-25T17:08:23.563Z"
     }
   ]
 }

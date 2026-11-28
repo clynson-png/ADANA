@@ -1,6 +1,6 @@
 {
   "schema": "HCI_ATHLETE_PORTAL_PUBLICATION_MANIFEST_V1",
-  "generatedAt": "2026-11-28T16:51:13.020Z",
+  "generatedAt": "2026-11-28T17:28:50.964Z",
   "sourceAuthority": "HCI20_LOCAL_CANONICAL_SQLITE",
   "athleteCount": 8,
   "portals": [
@@ -449,7 +449,7 @@
       "publishedPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
       "publishedPublicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
       "portal": "azevedo-luiz/athlete.html",
-      "publishedAt": "2026-11-28T16:51:13.020Z"
+      "publishedAt": "2026-11-28T17:28:50.964Z"
     }
   ]
 }

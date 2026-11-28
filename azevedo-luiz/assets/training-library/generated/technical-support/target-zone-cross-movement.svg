@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Movimento em cruz na Zona de Disparo</title>
+  <desc id="desc">Diagrama técnico do movimento vertical e horizontal da visada em cruz, seguido de retorno ao centro.</desc>
+  <rect width="1200" height="700" rx="24" fill="#eef3f7"/>
+  <rect x="36" y="36" width="1128" height="628" rx="22" fill="#fff" stroke="#cad6df" stroke-width="3"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#183c5b">MOVIMENTO EM CRUZ · ZONA DE DISPARO</text>
+  <text x="600" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#52697c">CROSS-PATTERN AIMING · FIRING ZONE</text>
+  <g fill="none" stroke="#73889a" stroke-width="5">
+    <circle cx="600" cy="405" r="205"/><circle cx="600" cy="405" r="150"/><circle cx="600" cy="405" r="92"/><circle cx="600" cy="405" r="36"/>
+  </g>
+  <path d="M600 205 V605 M400 405 H800" fill="none" stroke="#2373a8" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#2373a8">
+    <path d="M600 190 L580 222 H620 Z"/><path d="M600 620 L580 588 H620 Z"/>
+    <path d="M385 405 L417 385 V425 Z"/><path d="M815 405 L783 385 V425 Z"/>
+  </g>
+  <circle cx="600" cy="405" r="22" fill="#20845a" stroke="#fff" stroke-width="7"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#16754b">MOVIMENTAR · RECONHECER · CENTRALIZAR</text>
+</svg>

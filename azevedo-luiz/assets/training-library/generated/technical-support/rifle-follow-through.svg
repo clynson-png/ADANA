@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Continuidade do disparo — carabina</title>
+  <desc id="desc">Diagrama em duas etapas com a posição de carabina mantida e o alinhamento preservado após o disparo.</desc>
+  <rect width="1200" height="700" rx="24" fill="#eef3f7"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#183c5b">CARABINA · FOLLOW THROUGH</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="36" y="100" width="548" height="530" rx="18" fill="#fff" stroke="#cad6df" stroke-width="3"/>
+    <rect x="616" y="100" width="548" height="530" rx="18" fill="#fff" stroke="#cad6df" stroke-width="3"/>
+    <text x="310" y="148" text-anchor="middle" font-size="24" font-weight="700" fill="#36556d">1 · EXECUTAR / EXECUTE</text>
+    <text x="890" y="148" text-anchor="middle" font-size="24" font-weight="700" fill="#16754b">2 · MANTER / HOLD</text>
+  </g>
+  <g fill="none" stroke="#23445e" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="150" cy="270" r="42" fill="#d8e3eb" stroke-width="8"/>
+    <path d="M150 316 L150 475 M150 360 L255 390 L390 390" stroke-width="28"/>
+    <path d="M276 381 L350 381 L382 365 L456 365 L456 382 L495 382 L495 398 L456 398 L456 415 L382 415 L350 399 L276 399" stroke-width="10"/>
+    <path d="M142 475 L110 560 M158 475 L202 560" stroke-width="22"/>
+    <circle cx="730" cy="270" r="42" fill="#d8e3eb" stroke-width="8"/>
+    <path d="M730 316 L730 475 M730 360 L835 390 L970 390" stroke-width="28"/>
+    <path d="M856 381 L930 381 L962 365 L1036 365 L1036 382 L1075 382 L1075 398 L1036 398 L1036 415 L962 415 L930 399 L856 399" stroke-width="10"/>
+    <path d="M722 475 L690 560 M738 475 L782 560" stroke-width="22"/>
+  </g>
+  <g fill="none" stroke="#2373a8" stroke-width="5"><path d="M496 390 L550 390"/><path d="M1076 390 L1127 390"/></g>
+  <g fill="none" stroke="#20845a" stroke-width="6" stroke-dasharray="12 10"><path d="M496 380 L550 380"/><path d="M1076 380 L1127 380"/></g>
+  <g fill="none" stroke="#73889a" stroke-width="4">
+    <circle cx="552" cy="386" r="49"/><circle cx="1128" cy="386" r="49"/>
+    <circle cx="552" cy="386" r="32"/><circle cx="1128" cy="386" r="32"/>
+    <circle cx="552" cy="386" r="14"/><circle cx="1128" cy="386" r="14"/>
+  </g>
+  <path d="M600 354 L600 418 M584 402 L600 418 L616 402" fill="none" stroke="#16754b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#16754b">continue a posição e a visada</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Pouso controlado — carabina</title>
+  <desc id="desc">Diagrama de descida vertical controlada da visada de carabina, contrastada com desvio horizontal.</desc>
+  <rect width="1200" height="700" rx="24" fill="#eef3f7"/>
+  <rect x="36" y="36" width="1128" height="628" rx="22" fill="#fff" stroke="#cad6df" stroke-width="3"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#183c5b">CARABINA · POUSO SUAVE / CONTROLLED SETTLING</text>
+  <g fill="none" stroke="#73889a" stroke-width="5">
+    <circle cx="835" cy="365" r="172"/><circle cx="835" cy="365" r="126"/><circle cx="835" cy="365" r="80"/><circle cx="835" cy="365" r="34"/>
+    <path d="M663 365 H1007 M835 193 V537"/>
+  </g>
+  <circle cx="835" cy="365" r="14" fill="#20845a"/>
+  <path d="M540 188 V333" fill="none" stroke="#20845a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M518 307 L540 339 L562 307" fill="none" stroke="#20845a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="540" cy="185" r="28" fill="#d9efe4" stroke="#20845a" stroke-width="7"/>
+  <path d="M540 341 L835 365" fill="none" stroke="#20845a" stroke-width="7" stroke-dasharray="12 12"/>
+  <path d="M540 365 H710" fill="none" stroke="#c34848" stroke-width="9" stroke-dasharray="14 12"/>
+  <path d="M693 348 L711 365 L693 382" fill="none" stroke="#c34848" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial,sans-serif" font-size="22" font-weight="700">
+    <text x="145" y="235" fill="#20845a">TRAJETÓRIA VERTICAL</text>
+    <text x="145" y="270" fill="#52697c">Vertical controlled path</text>
+    <text x="145" y="405" fill="#c34848">EVITAR DESVIO LATERAL</text>
+    <text x="145" y="440" fill="#52697c">Avoid horizontal drift</text>
+  </g>
+  <path d="M83 210 H120 M83 380 H120" stroke="#20845a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M83 420 H120" stroke="#c34848" stroke-width="10" stroke-linecap="round"/>
+</svg>

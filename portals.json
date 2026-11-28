@@ -1,6 +1,6 @@
 {
   "schema": "HCI_ATHLETE_PORTAL_PUBLICATION_MANIFEST_V1",
-  "generatedAt": "2026-11-25T17:08:23.563Z",
+  "generatedAt": "2026-11-28T16:51:13.020Z",
   "sourceAuthority": "HCI20_LOCAL_CANONICAL_SQLITE",
   "athleteCount": 8,
   "portals": [
@@ -405,18 +405,18 @@
         "labelEn": "1 training week",
         "dateBasis": "SESSION_SCHEDULE",
         "calendarScopeReliable": true,
-        "startDate": "2026-11-23",
-        "endDate": "2026-11-29",
+        "startDate": "2026-11-30",
+        "endDate": "2026-12-06",
         "daySpan": 7,
         "weekSpan": 1,
-        "monthSpan": 1,
-        "sessionCount": 8,
-        "technicalCount": 4,
-        "physicalCount": 2,
-        "mentalCount": 2,
+        "monthSpan": 2,
+        "sessionCount": 11,
+        "technicalCount": 7,
+        "physicalCount": 4,
+        "mentalCount": 0,
         "domains": [
           {
-            "domain": "MENTAL",
+            "domain": "AEROBIC",
             "count": 2
           },
           {
@@ -425,14 +425,11 @@
           },
           {
             "domain": "TECHNICAL",
-            "count": 4
+            "count": 7
           }
-        ],
-        "blockedReason": null,
-        "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V1",
-        "publishedPlanVersionId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE_V10"
+        ]
       },
-      "portalPersistedAt": "2026-11-25T16:33:45.001Z",
+      "portalPersistedAt": "2026-11-28T16:48:12.148Z",
       "adanaStaticKnowledge": {
         "status": "PUBLISHED_WITH_AUTHORIZED_ATHLETE_PORTAL",
         "schema": "ADANA_STATIC_PORTAL_N2_1_KNOWLEDGE_V1",
@@ -441,17 +438,18 @@
         "selectedSourceChunkCount": 86
       },
       "staleAfterDays": 10,
-      "sourcePlanId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE",
-      "sourcePlanVersionId": "HCI_PLAN_ADC2EB087CC8E8E545FBAB4735E7E02023E535CE_V10",
-      "sourcePlanVersion": 11,
+      "sourcePlanId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE",
+      "sourcePlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
+      "sourcePlanVersion": 6,
       "publicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
-      "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V1",
-      "currentVersionNumber": 1,
-      "currentPlanApprovalStatus": "DRAFT",
-      "replacementStatus": "APPROVED_SOURCE_RETAINED",
-      "blockedByCurrentPlanVersionId": null,
+      "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
+      "currentVersionNumber": 6,
+      "currentPlanApprovalStatus": "COACH_APPROVED",
+      "replacementStatus": "CURRENT_APPROVED",
+      "publishedPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
+      "publishedPublicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
       "portal": "azevedo-luiz/athlete.html",
-      "publishedAt": "2026-11-25T17:08:23.563Z"
+      "publishedAt": "2026-11-28T16:51:13.020Z"
     }
   ]
 }

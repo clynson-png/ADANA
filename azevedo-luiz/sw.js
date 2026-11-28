@@ -1,6 +1,6 @@
-const CACHE = "hci-athlete-azevedo-luiz-4b375be46791e810f0d3";
+const CACHE = "hci-athlete-azevedo-luiz-67f1c1c3893e39da5ffb";
 const PREFIX = "hci-athlete-azevedo-luiz-";
-const PRECACHE = ["./athlete.html","./portal-data-22e29ab5b4cdc1d5af45.json","./manifest.webmanifest","./icon-192.png","./icon-512.png","./assets/athlete-5NFwUBnD.js","./assets/athlete-weg4RqnM.css"];
+const PRECACHE = ["./athlete.html","./portal-data-ca7067e8d7bf14593ee4.json","./manifest.webmanifest","./icon-192.png","./icon-512.png","./assets/athlete-BSFU-V07.js","./assets/athlete-CynxZ3rs.css"];
 const ROOT = new URL('./', self.registration.scope);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE.map(file => new URL(file, ROOT)))));

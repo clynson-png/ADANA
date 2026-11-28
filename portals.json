@@ -1,6 +1,6 @@
 {
   "schema": "HCI_ATHLETE_PORTAL_PUBLICATION_MANIFEST_V1",
-  "generatedAt": "2026-11-28T17:28:50.964Z",
+  "generatedAt": "2026-11-28T17:35:52.011Z",
   "sourceAuthority": "HCI20_LOCAL_CANONICAL_SQLITE",
   "athleteCount": 8,
   "portals": [
@@ -429,7 +429,7 @@
           }
         ]
       },
-      "portalPersistedAt": "2026-11-28T16:48:12.148Z",
+      "portalPersistedAt": "2026-11-28T17:34:21.984Z",
       "adanaStaticKnowledge": {
         "status": "PUBLISHED_WITH_AUTHORIZED_ATHLETE_PORTAL",
         "schema": "ADANA_STATIC_PORTAL_N2_1_KNOWLEDGE_V1",
@@ -440,16 +440,16 @@
       "staleAfterDays": 10,
       "sourcePlanId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE",
       "sourcePlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
-      "sourcePlanVersion": 6,
+      "sourcePlanVersion": 7,
       "publicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
-      "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
-      "currentVersionNumber": 6,
+      "currentPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V7",
+      "currentVersionNumber": 7,
       "currentPlanApprovalStatus": "COACH_APPROVED",
       "replacementStatus": "CURRENT_APPROVED",
       "publishedPlanVersionId": "HCI_PLAN_18B564FA2AE13D7C8EB9E3505AB8826E9526B1EE_V6",
       "publishedPublicationUrl": "https://clynson-png.github.io/ADANA/azevedo-luiz/athlete.html",
       "portal": "azevedo-luiz/athlete.html",
-      "publishedAt": "2026-11-28T17:28:50.964Z"
+      "publishedAt": "2026-11-28T17:35:52.011Z"
     }
   ]
 }
